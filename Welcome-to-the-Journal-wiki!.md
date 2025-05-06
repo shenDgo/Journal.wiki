@@ -1,8 +1,4 @@
 
-[日记-250430.docx](https://github.com/user-attachments/files/19970742/-250430.docx)
-Welcome to the Journal wiki!
-
-
 投资，并不是一场面向观众的表演，它不需要任何观众。它需要的是独立的思考，漫长的等待。
 投资，是一场寂静的修行，需要在无人喝彩时，甚至别人质疑时，依然坚定前行。
 
